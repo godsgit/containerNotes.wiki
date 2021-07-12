@@ -6,6 +6,10 @@ What is a Docker?
 Appendix:
 
 Docker Commands\
-a. docker version
+a. Check docker version - `docker version`\
+b. Check host information - `docker info`\
+c. Pull Image - `docker pull registry:5000/alpine` \
+d.
+
 
 
