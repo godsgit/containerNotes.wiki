@@ -1,6 +1,9 @@
 What is a Docker?
 
 1. Docker is an [Open platform](https://en.wikipedia.org/wiki/Open_platform) for developing, shipping and running applications.
+2. Docker is the de facto standard to build and share containerized apps - from desktop, to the cloud.
+ 
+**Containers are a standardized unit of software that allows developers to isolate their app from its environment, solving the “it works on my machine” headache. Docker is the de facto standard to build and share containerized apps - from desktop, to the cloud.**
 
 
 Appendix:
