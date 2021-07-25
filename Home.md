@@ -12,7 +12,7 @@ Docker Commands\
 a. Check docker version - `docker version`\
 b. Check host information - `docker info`\
 c. Pull Image - `docker pull registry:5000/alpine` \
-d.
+d. Create container registry - `ctr container create registry:5000/alpine:latest alpine`
 
 
 containerd\
