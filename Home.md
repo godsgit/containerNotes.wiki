@@ -20,7 +20,7 @@ containerd\
 a. Check command help - `ctr`\
 b. Check version - `ctr --version`\
 c. Pull an image - ` ctr images pull --skip-verify --plain-http registry:5000/alpine:latest`\
-d. Create container - `ctr container create registry:5000/alpine:latest alpine`\ *NOTE - alpine is the name of the container.*
+d. Create container - `ctr container create registry:5000/alpine:latest alpine`. *NOTE - alpine is the name of the container.*\
 e. List Container - `ctr container list`\
 f. Check Container Info - `ctr container info`\
 g. Start a task - `ctr task start alpine`\
@@ -29,5 +29,6 @@ j. List task - `ctr task list`\
 k. Task Pause - `ctr task pause alpine`\
 l. Task Resume - `ctr tasks resume alpine`\
 m. Delete task - `ctr container delete alpine`\
+
 
 
