@@ -12,11 +12,13 @@ Docker Commands\
 a. Check docker version - `docker version`\
 b. Check host information - `docker info`\
 c. Pull Image - `docker pull registry:5000/alpine` \
-d. Create container registry - `ctr container create registry:5000/alpine:latest alpine`
+
 
 
 containerd\
 a. Check command help - `ctr`\
 b. Check version - `ctr --version`\
-c. Pull an image - ` ctr images pull --skip-verify --plain-http registry:5000/alpine:latest`
+c. Pull an image - ` ctr images pull --skip-verify --plain-http registry:5000/alpine:latest`\
+d. Create container registry - `ctr container create registry:5000/alpine:latest alpine`
+
 
