@@ -15,4 +15,6 @@ c. Pull Image - `docker pull registry:5000/alpine` \
 d.
 
 
+containerd\
+a. Check command help - `ctr`
 
