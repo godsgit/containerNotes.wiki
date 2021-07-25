@@ -31,7 +31,8 @@ l. Task Resume - `ctr tasks resume alpine`\
 m. Delete task - `ctr container delete alpine` \
 n. Export image as tar archive - `ctr image export alpine.tar registry:5000/alpine:latest`\
 o. Push image - `ctr image push --skip-verify --plain-http registry:5000/alpine:latest`\
-p. Remove Image - `ctr image rm`
+p. Remove Image - `ctr image rm <Image REF>`
+
 
 
 
