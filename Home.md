@@ -11,7 +11,7 @@ Appendix:
 Docker Commands\
 a. Check docker version - `docker version`\
 b. Check host information - `docker info`\
-c. Pull Image - `docker pull registry:5000/alpine` \
+c. Pull Image - `docker pull registry:5000/alpine`
 
 
 
