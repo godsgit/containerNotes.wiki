@@ -16,5 +16,7 @@ d.
 
 
 containerd\
-a. Check command help - `ctr`
+a. Check command help - `ctr`\
+b. Check version - `ctr --version`\
+c. Pull an image - ` ctr images pull --skip-verify --plain-http registry:5000/alpine:latest`
 
