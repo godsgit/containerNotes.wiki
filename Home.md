@@ -28,7 +28,8 @@ i. Attach to a task - `ctr task attach alpine`\
 j. List task - `ctr task list`\
 k. Task Pause - `ctr task pause alpine`\
 l. Task Resume - `ctr tasks resume alpine`\
-m. Delete task - `ctr container delete alpine`\
+m. Delete task - `ctr container delete alpine` \
+n. Export image as tar archive - `ctr image export alpine.tar registry:5000/alpine:latest`\
 
 
 
