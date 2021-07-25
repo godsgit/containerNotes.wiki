@@ -15,10 +15,19 @@ c. Pull Image - `docker pull registry:5000/alpine` \
 
 
 
+
 containerd\
 a. Check command help - `ctr`\
 b. Check version - `ctr --version`\
 c. Pull an image - ` ctr images pull --skip-verify --plain-http registry:5000/alpine:latest`\
-d. Create container registry - `ctr container create registry:5000/alpine:latest alpine`
+d. Create container - `ctr container create registry:5000/alpine:latest alpine`\
+e. List Container - `ctr container list`\
+f. Check Container Info - `ctr container info`\
+g. Start a task - `ctr task start alpine`\
+i. Attach to a task - `ctr task attach alpine`\
+j. List task - `ctr task list`\
+k. Task Pause - `ctr task pause alpine`\
+l. Task Resume - `ctr tasks resume alpine`\
+m.
 
 
