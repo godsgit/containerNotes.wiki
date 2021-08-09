@@ -34,7 +34,9 @@ o. Push image - `ctr image push --skip-verify --plain-http registry:5000/alpine:
 p. Remove Image - `ctr image rm <Image REF>`
 
 podman\
-
+a. Check podman version - `podman --version`\
+b. Pull image - podman pull registry:5000/alpine\
+c. 
 
 
 
