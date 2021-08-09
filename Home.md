@@ -11,7 +11,7 @@ Appendix:
 Docker Commands\
 a. Check docker version - `docker version`\
 b. Check host information - `docker info`\
-c. Pull Image - `docker pull registry:5000/alpine`
+c. Pull Image - `docker pull registry:5000/alpine`\
 
 
 
@@ -36,7 +36,9 @@ p. Remove Image - `ctr image rm <Image REF>`
 podman\
 a. Check podman version - `podman --version`\
 b. Pull image - podman pull registry:5000/alpine\
-c. 
+c. List Images - `podman images`\
+d. Run Images in background - ` podman run -dt registry:5000/alpine`\
+e. 
 
 
 
