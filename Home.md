@@ -38,7 +38,13 @@ a. Check podman version - `podman --version`\
 b. Pull image - podman pull registry:5000/alpine\
 c. List Images - `podman images`\
 d. Run Images in background - ` podman run -dt registry:5000/alpine`\
-e. 
+e. Run Image in an interactive mode - `podman run -it registry:5000/alpine sh`\
+f. List running container - `podman ps`\
+g. Inspect a container - `podman inspect`\
+h. Manage container - `podman container --help`\
+i. Manage Images - `podman image --help`\
+
+
 
 
 
